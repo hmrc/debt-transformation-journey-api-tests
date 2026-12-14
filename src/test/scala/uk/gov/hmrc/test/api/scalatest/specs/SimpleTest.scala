@@ -1,5 +1,5 @@
 /*
- * Copyright 2024 HM Revenue & Customs
+ * Copyright 2026 HM Revenue & Customs
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -14,10 +14,14 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.api.specs
+package uk.gov.hmrc.test.api.scalatest.specs
 
-import org.scalatest.featurespec.AnyFeatureSpec
+import org.scalatest.flatspec.AnyFlatSpec
 import org.scalatest.matchers.should.Matchers
-import org.scalatest.GivenWhenThen
 
-trait BaseSpec extends AnyFeatureSpec with GivenWhenThen with Matchers {}
+class SmokeSpec extends AnyFlatSpec with Matchers {
+
+  "ScalaTest framework" should "be configured correctly" in {
+    true shouldBe true
+  }
+}
