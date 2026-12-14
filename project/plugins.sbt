@@ -4,10 +4,10 @@ resolvers += Resolver.url("HMRC-open-artefacts-ivy2", url("https://open.artefact
 )
 addSbtPlugin("uk.gov.hmrc"       % "sbt-auto-build" % "3.24.0")
 addSbtPlugin("org.scalameta"     % "sbt-scalafmt"   % "2.6.2")
-addSbtPlugin("org.playframework" % "sbt-plugin"     % "3.0.11")
+addSbtPlugin("org.playframework" % "sbt-plugin"     % "3.0.12")
 
 // To use this plugin, run: sbt dependencyUpdates
-addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.7.0")
+addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.7.1")
 
 /* Allows commands like `sbt dependencyBrowseGraph` to view the dependency graph locally. */
 addDependencyTreePlugin

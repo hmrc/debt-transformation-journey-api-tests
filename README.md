@@ -10,14 +10,14 @@ Prior to executing the tests ensure you have:
  - Installed [MongoDB](https://docs.mongodb.com/manual/installation/) 
  - Installed/configured [service manager](https://github.com/hmrc/service-manager)
 
-### To run the scalaTests
+### To run the tests
 
 1. Right click on the `src/test/scala/uk/gov/hmrc/test/api/scalatest` package
 2. Select "Run ScalaTest in 'scala'...
 
 will run the scalaTests in the runner
 
-Other ways to run scala test:
+Other ways to run the test:
 
 Go to `src/test/scala/uk/gov/hmrc/test/api/scalatest/specs`
 1. Open each `*Spec.scala` file
