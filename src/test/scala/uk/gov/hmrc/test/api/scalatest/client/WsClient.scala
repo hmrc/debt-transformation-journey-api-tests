@@ -19,7 +19,7 @@ package uk.gov.hmrc.test.api.scalatest.client
 import com.typesafe.scalalogging.LazyLogging
 import org.apache.pekko.actor.ActorSystem
 import org.apache.pekko.util.ByteString
-import play.api.libs.json.{JsValue, Json}
+import play.api.libs.json.{ JsValue, Json }
 import play.api.libs.ws.*
 import play.api.libs.ws.ahc.StandaloneAhcWSClient
 
