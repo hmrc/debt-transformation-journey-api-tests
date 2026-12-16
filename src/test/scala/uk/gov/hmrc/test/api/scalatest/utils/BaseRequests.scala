@@ -16,7 +16,7 @@
 
 package uk.gov.hmrc.test.api.scalatest.utils
 
-import org.slf4j.{Logger, LoggerFactory}
+import org.slf4j.{ Logger, LoggerFactory }
 import play.api.libs.json.Json
 import uk.gov.hmrc.test.api.scalatest.client.WsClient
 

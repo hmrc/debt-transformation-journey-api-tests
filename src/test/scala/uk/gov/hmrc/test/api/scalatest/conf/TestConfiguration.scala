@@ -16,7 +16,7 @@
 
 package uk.gov.hmrc.test.api.scalatest.conf
 
-import com.typesafe.config.{Config, ConfigFactory}
+import com.typesafe.config.{ Config, ConfigFactory }
 import uk.gov.hmrc.api.conf.TestEnvironment
 
 object TestConfiguration extends TestEnvironment {
