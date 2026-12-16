@@ -19,7 +19,7 @@ package uk.gov.hmrc.test.api.scalatest.specs
 import org.scalatest.flatspec.AnyFlatSpec
 import org.scalatest.matchers.should.Matchers
 
-class SmokeSpec extends AnyFlatSpec with Matchers {
+class SimpleTest extends AnyFlatSpec with Matchers {
 
   "ScalaTest framework" should "be configured correctly" in {
     true shouldBe true
